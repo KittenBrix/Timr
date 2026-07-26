@@ -1,0 +1,9 @@
+# Python (timr-api)
+.venv/
+__pycache__/
+*.pyc
+timr-api/timr.db
+timr-api/server.log
+
+# OS
+.DS_Store
